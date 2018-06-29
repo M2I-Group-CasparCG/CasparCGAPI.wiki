@@ -3,3 +3,8 @@
 
 ***
 `POST` | `HOST:PORT`/api/v1/caspars
+
+    {
+	"ipAddr":"{{casparIpAddr}}",
+	"name":"Caspar1"
+    }
