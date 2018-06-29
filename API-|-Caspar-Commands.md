@@ -27,7 +27,7 @@ A JSON object describing the created caspar instance
 
 ```Javascript
 {
-    "object": "Caspar",
+    "object": "Caspar1",
     "producers": {},
     "consumers": {},
     "channels": {},
