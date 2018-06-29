@@ -13,6 +13,15 @@
 >
 >`amcpPort` Port of the caspar instance [ 5250 ]  
 
+### Example
+
+```Javascript
+    {
+	"ipAddr":"127.0.0.1",
+	"name":"Caspar1"
+    }
+```
+
 ### HTTP Return
 A JSON object describing the created caspar instance
 
@@ -51,11 +60,3 @@ A JSON object describing the created caspar instance
 }
 ```
 
-### Example
-
-```Javascript
-    {
-	"ipAddr":"127.0.0.1",
-	"name":"Caspar1"
-    }
-```
