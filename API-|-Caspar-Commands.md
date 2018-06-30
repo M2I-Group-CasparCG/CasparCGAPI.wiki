@@ -1,4 +1,6 @@
 
+[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+
 ***
 ##  casparAdd
 ### HTTP Request
@@ -59,6 +61,8 @@
 		"medias":{}}}
 ```
 
+[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+
 ***
 ##  casparRestart
 ### HTTP Request
@@ -89,6 +93,8 @@
 		"returnCode":500,
 		"returnMessage":"Error on tcp socket"}}
 ```
+
+[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
 
 ***
 ##  casparIni
@@ -222,30 +228,7 @@
 		"lastLayerId":20}]]
 ```
 
-***
-##  casparDelete
-### HTTP Request
-`DELETE` | `apiUrl`/api/v1/caspars/`casparId`/    
-
-### HTTP RETURN
-
-#### Error : return the error message
-```Javascript
-{
-		"object":"message",
-		"code":404,
-		"type":"Ressource not found",
-		"description":"caspar instance not found"}
-```
-
-#### Success : return the action description
-```Javascript
-{
-		"object":"message",
-		"code":202,
-		"type":"Success",
-		"description":"caspar instance deleted"}
-```
+[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
 
 ***
 ##  casparGet
@@ -299,6 +282,8 @@
 		"channelsNb":3,
 		"medias":{}}}
 ```
+
+[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
 
 ***
 ##  casparGetAll
@@ -379,6 +364,8 @@
 		"medias":{}}}]]
 ```
 
+[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+
 ***
 ##  casparEdit
 ### HTTP Request
@@ -411,4 +398,31 @@
 		"description":{
 		"ipAddr":"127.0.0.1",
 		"name":"editedName"}}
+```
+
+[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+
+***
+##  casparDelete
+### HTTP Request
+`DELETE` | `apiUrl`/api/v1/caspars/`casparId`/    
+
+### HTTP RETURN
+
+#### Error : return the error message
+```Javascript
+{
+		"object":"message",
+		"code":404,
+		"type":"Ressource not found",
+		"description":"caspar instance not found"}
+```
+
+#### Success : return the action description
+```Javascript
+{
+		"object":"message",
+		"code":202,
+		"type":"Success",
+		"description":"caspar instance deleted"}
 ```
