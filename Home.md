@@ -1,2 +1,5 @@
-Welcome to the CasparCGAPI wiki!
+# Welcome to the CasparCGAPI wiki !
 
+## API documentation
+
+## Socket.IO documentation
