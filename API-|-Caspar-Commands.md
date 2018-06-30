@@ -22,7 +22,7 @@
 
 ### HTTP RETURN
 
-#### The created caspar instance
+#### Return : The created caspar instance
 ```Javascript
 {
 		"object":"Caspar",
@@ -60,6 +60,37 @@
 ```
 
 ***
+##  casparRestart
+### HTTP Request
+`POST` | `apiUrl`/api/v1/caspars/`casparId`/restart    
+
+### BODY
+> No body required
+
+### HTTP RETURN
+
+#### Succes Response
+```Javascript
+{
+		"object":"message",
+		"code":202,
+		"type":"Success",
+		"description":"successful restart"}
+```
+
+#### Error response
+```Javascript
+{
+		"object":"message",
+		"code":500,
+		"type":"AMCP protocol error",
+		"description":{
+		"command":"RESTART",
+		"returnCode":500,
+		"returnMessage":"Error on tcp socket"}}
+```
+
+***
 ##  casparIni
 ### HTTP Request
 `POST` | `apiUrl`/api/v1/caspars/`casparId`/ini/    
@@ -69,7 +100,7 @@
 
 ### HTTP RETURN
 
-#### Return an array with the 3 initialized channels
+#### Return : an array with the 3 initialized channels
 ```Javascript
 [[1,
 		{
@@ -192,34 +223,28 @@
 ```
 
 ***
-##  casparRestart
+##  casparDelete
 ### HTTP Request
-`POST` | `apiUrl`/api/v1/caspars/`casparId`/restart    
-
-### BODY
-> No body required
+`DELETE` | `apiUrl`/api/v1/caspars/`casparId`/    
 
 ### HTTP RETURN
 
-#### Succes response
+#### Error : return the error message
+```Javascript
+{
+		"object":"message",
+		"code":404,
+		"type":"Ressource not found",
+		"description":"caspar instance not found"}
+```
+
+#### Success : return the action description
 ```Javascript
 {
 		"object":"message",
 		"code":202,
 		"type":"Success",
-		"description":"successful restart"}
-```
-
-#### Error response
-```Javascript
-{
-		"object":"message",
-		"code":500,
-		"type":"AMCP protocol error",
-		"description":{
-		"command":"RESTART",
-		"returnCode":500,
-		"returnMessage":"Error on tcp socket"}}
+		"description":"caspar instance deleted"}
 ```
 
 ***
@@ -229,7 +254,7 @@
 
 ### HTTP RETURN
 
-#### ERROR : Return the error description
+#### Error : Return the error description
 ```Javascript
 {
 		"object":"message",
@@ -238,7 +263,7 @@
 		"description":"caspar instance not found"}
 ```
 
-#### SUCCESS : Return the requested caspar instance
+#### Success : Return the requested caspar instance
 ```Javascript
 {
 		"object":"Caspar",
@@ -282,7 +307,7 @@
 
 ### HTTP RETURN
 
-#### Return an array containing the differents caspars instances
+#### Return : an array containing the differents caspars instances
 ```Javascript
 [[1,
 		{
@@ -377,7 +402,7 @@
 
 ### HTTP RETURN
 
-#### Return a description of the edited parameters. If a parameters is unkown, it is returned with the "not found" value.
+#### Return : a description of the edited parameters. If a parameters is unkown, it is returned with the "not found" value.
 ```Javascript
 {
 		"object":"message",
@@ -386,29 +411,4 @@
 		"description":{
 		"ipAddr":"127.0.0.1",
 		"name":"editedName"}}
-```
-
-***
-##  casparDelete
-### HTTP Request
-`DELETE` | `apiUrl`/api/v1/caspars/`casparId`/    
-
-### HTTP RETURN
-
-#### ERROR : return the error message
-```Javascript
-{
-		"object":"message",
-		"code":404,
-		"type":"Ressource not found",
-		"description":"caspar instance not found"}
-```
-
-#### SUCCES : return the action description
-```Javascript
-{
-		"object":"message",
-		"code":202,
-		"type":"Success",
-		"description":"caspar instance deleted"}
 ```
