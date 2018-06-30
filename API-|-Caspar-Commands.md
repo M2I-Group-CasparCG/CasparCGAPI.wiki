@@ -1,108 +1,414 @@
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
-
 
 ***
-## Caspar Add
+##  casparAdd
 ### HTTP Request
-  `POST` | `HOST:PORT`/api/v1/caspars
+`POST` | `apiUrl`/api/v1/caspars/    
 
-#### Body parameters
->`name` Label to give to the caspar instance [ Default Caspar ]
+### BODY
+
+#### PARAMS
+
+> `ipAddr`
 >
->`ipAddr` IP Address of the caspar instance [ 127.0.0.1 ]
+> `name`
 >
->`amcpPort` Port of the caspar instance [ 5250 ]  
-
-### Example
-
-```Javascript
-    {
-	"ipAddr":"127.0.0.1",
-	"name":"Caspar1"
-    }
-```
-
-### HTTP Return
-A JSON object describing the created caspar instance
-
+#### EXAMPLE
 ```Javascript
 {
-    "object": "Caspar1",
-    "producers": {},
-    "consumers": {},
-    "channels": {},
-    "layers": {},
-    "playlists": {},
-    "medias": {},
-    "id": 1,
-    "casparCommon": {
-        "name": "Default Caspar",
-        "id": 2,
-        "ipAddr": "127.0.0.1",
-        "amcpPort": 5250,
-        "oscDefaultPort": null,
-        "oscPredefinedClient": [],
-        "logLevel": null,
-        "mediaPath": null,
-        "logPath": null,
-        "templatePath": null,
-        "thumbnailsPath": null,
-        "pgmId": null,
-        "pvwId": null,
-        "mvId": null,
-        "online": false,
-        "socket": null,
-        "casparVersion": null,
-        "casparPath": null,
-        "channelsNb": 0,
-        "medias": {}
-    }
-}
+		"ipAddr":"casparIpAddr",
+		"name":"Caspar1"
+	}
 ```
 
+### HTTP RETURN
+
+#### The created caspar instance
+```Javascript
+{
+		"object":"Caspar",
+		"producers":{},
+		"consumers":{},
+		"channels":{},
+		"layers":{},
+		"playlists":{},
+		"medias":{},
+		"id":2,
+		"casparCommon":{
+		"name":"Caspar1",
+		"id":2,
+		"ipAddr":"127.0.0.1",
+		"amcpPort":5250,
+		"oscDefaultPort":6250,
+		"oscPredefinedClient":[],
+		"logLevel":null,
+		"mediaPath":"media/",
+		"logPath":"log/",
+		"templatePath":"/media/skg/DATA/SOFTWARE/CasparCG Server/template/",
+		"thumbnailsPath":"thumbnail/",
+		"pgmId":2,
+		"pvwId":3,
+		"mvId":1,
+		"online":true,
+		"socket":null,
+		"xmlHandler":{
+		"XMLStringParam":"/media/skg/DATA/DOCUMENTS/git/CasparCGAPI/utilities/API/caspar.config",
+		"isFile":false},
+		"casparVersion":"2.1.0.472 dc2e94b Beta 2",
+		"casparPath":"/media/skg/DATA/SOFTWARE/CasparCG Server/",
+		"channelsNb":3,
+		"medias":{}}}
+```
 
 ***
-## Caspar Restart
+##  casparIni
 ### HTTP Request
-  `POST` | `HOST:PORT`/api/v1/caspars\/`casparId`/restart
+`POST` | `apiUrl`/api/v1/caspars/`casparId`/ini/    
 
-#### Body parameters
-> no body needed
+### BODY
+> No body required
 
-### HTTP Return
-A JSON object describing the created caspar instance
+### HTTP RETURN
 
+#### Return an array with the 3 initialized channels
+```Javascript
+[[1,
+		{
+		"object":"Channel",
+		"id":1,
+		"name":"MVW",
+		"videoMode":null,
+		"consumers":{},
+		"consumersNb":0,
+		"producers":{},
+		"casparCommon":{
+		"name":"Caspar1",
+		"id":2,
+		"ipAddr":"127.0.0.1",
+		"amcpPort":5250,
+		"oscDefaultPort":6250,
+		"oscPredefinedClient":[],
+		"logLevel":null,
+		"mediaPath":"media/",
+		"logPath":"log/",
+		"templatePath":"/media/skg/DATA/SOFTWARE/CasparCG Server/template/",
+		"thumbnailsPath":"thumbnail/",
+		"pgmId":2,
+		"pvwId":3,
+		"mvId":1,
+		"online":false,
+		"socket":null,
+		"xmlHandler":{
+		"XMLStringParam":"/media/skg/DATA/DOCUMENTS/git/CasparCGAPI/utilities/API/caspar.config",
+		"isFile":false},
+		"casparVersion":"2.1.0.472 dc2e94b Beta 2",
+		"casparPath":"/media/skg/DATA/SOFTWARE/CasparCG Server/",
+		"channelsNb":3,
+		"medias":{}},
+		"backgroundLayer":10,
+		"selectedInput":0,
+		"state":[],
+		"audioLevels":{},
+		"layers":{},
+		"lastLayerId":20,
+		"patterId":0}],
+		[2,
+		{
+		"object":"Channel",
+		"id":2,
+		"name":"PGM",
+		"videoMode":null,
+		"consumers":{},
+		"consumersNb":0,
+		"producers":{},
+		"casparCommon":{
+		"name":"Caspar1",
+		"id":2,
+		"ipAddr":"127.0.0.1",
+		"amcpPort":5250,
+		"oscDefaultPort":6250,
+		"oscPredefinedClient":[],
+		"logLevel":null,
+		"mediaPath":"media/",
+		"logPath":"log/",
+		"templatePath":"/media/skg/DATA/SOFTWARE/CasparCG Server/template/",
+		"thumbnailsPath":"thumbnail/",
+		"pgmId":2,
+		"pvwId":3,
+		"mvId":1,
+		"online":false,
+		"socket":null,
+		"xmlHandler":{
+		"XMLStringParam":"/media/skg/DATA/DOCUMENTS/git/CasparCGAPI/utilities/API/caspar.config",
+		"isFile":false},
+		"casparVersion":"2.1.0.472 dc2e94b Beta 2",
+		"casparPath":"/media/skg/DATA/SOFTWARE/CasparCG Server/",
+		"channelsNb":3,
+		"medias":{}},
+		"backgroundLayer":10,
+		"selectedInput":0,
+		"state":[],
+		"audioLevels":{},
+		"layers":{},
+		"lastLayerId":20}],
+		[3,
+		{
+		"object":"Channel",
+		"id":3,
+		"name":"PVW",
+		"videoMode":null,
+		"consumers":{},
+		"consumersNb":0,
+		"producers":{},
+		"casparCommon":{
+		"name":"Caspar1",
+		"id":2,
+		"ipAddr":"127.0.0.1",
+		"amcpPort":5250,
+		"oscDefaultPort":6250,
+		"oscPredefinedClient":[],
+		"logLevel":null,
+		"mediaPath":"media/",
+		"logPath":"log/",
+		"templatePath":"/media/skg/DATA/SOFTWARE/CasparCG Server/template/",
+		"thumbnailsPath":"thumbnail/",
+		"pgmId":2,
+		"pvwId":3,
+		"mvId":1,
+		"online":false,
+		"socket":null,
+		"xmlHandler":{
+		"XMLStringParam":"/media/skg/DATA/DOCUMENTS/git/CasparCGAPI/utilities/API/caspar.config",
+		"isFile":false},
+		"casparVersion":"2.1.0.472 dc2e94b Beta 2",
+		"casparPath":"/media/skg/DATA/SOFTWARE/CasparCG Server/",
+		"channelsNb":3,
+		"medias":{}},
+		"backgroundLayer":10,
+		"selectedInput":0,
+		"state":[],
+		"audioLevels":{},
+		"layers":{},
+		"lastLayerId":20}]]
+```
+
+***
+##  casparRestart
+### HTTP Request
+`POST` | `apiUrl`/api/v1/caspars/`casparId`/restart    
+
+### BODY
+> No body required
+
+### HTTP RETURN
+
+#### Succes response
 ```Javascript
 {
-    "object": "Caspar1",
-    "producers": {},
-    "consumers": {},
-    "channels": {},
-    "layers": {},
-    "playlists": {},
-    "medias": {},
-    "id": 1,
-    "casparCommon": {
-        "name": "Default Caspar",
-        "id": 2,
-        "ipAddr": "127.0.0.1",
-        "amcpPort": 5250,
-        "oscDefaultPort": null,
-        "oscPredefinedClient": [],
-        "logLevel": null,
-        "mediaPath": null,
-        "logPath": null,
-        "templatePath": null,
-        "thumbnailsPath": null,
-        "pgmId": null,
-        "pvwId": null,
-        "mvId": null,
-        "online": false,
-        "socket": null,
-        "casparVersion": null,
-        "casparPath": null,
-        "channelsNb": 0,
-        "medias": {}
-    }
-}
+		"object":"message",
+		"code":202,
+		"type":"Success",
+		"description":"successful restart"}
+```
+
+#### Error response
+```Javascript
+{
+		"object":"message",
+		"code":500,
+		"type":"AMCP protocol error",
+		"description":{
+		"command":"RESTART",
+		"returnCode":500,
+		"returnMessage":"Error on tcp socket"}}
+```
+
+***
+##  casparGet
+### HTTP Request
+`GET` | `apiUrl`/api/v1/caspars/`casparId`    
+
+### HTTP RETURN
+
+#### ERROR : Return the error description
+```Javascript
+{
+		"object":"message",
+		"code":404,
+		"type":"Ressource not found",
+		"description":"caspar instance not found"}
+```
+
+#### SUCCESS : Return the requested caspar instance
+```Javascript
+{
+		"object":"Caspar",
+		"producers":{},
+		"consumers":{},
+		"channels":{},
+		"layers":{},
+		"playlists":{},
+		"medias":{},
+		"id":1,
+		"casparCommon":{
+		"name":"Caspar1",
+		"id":1,
+		"ipAddr":"127.0.0.1",
+		"amcpPort":5250,
+		"oscDefaultPort":6250,
+		"oscPredefinedClient":[],
+		"logLevel":null,
+		"mediaPath":"media/",
+		"logPath":"log/",
+		"templatePath":"/media/skg/DATA/SOFTWARE/CasparCG Server/template/",
+		"thumbnailsPath":"thumbnail/",
+		"pgmId":2,
+		"pvwId":3,
+		"mvId":1,
+		"online":true,
+		"socket":null,
+		"xmlHandler":{
+		"XMLStringParam":"/media/skg/DATA/DOCUMENTS/git/CasparCGAPI/utilities/API/caspar.config",
+		"isFile":false},
+		"casparVersion":"2.1.0.472 dc2e94b Beta 2",
+		"casparPath":"/media/skg/DATA/SOFTWARE/CasparCG Server/",
+		"channelsNb":3,
+		"medias":{}}}
+```
+
+***
+##  casparGetAll
+### HTTP Request
+`GET` | `apiUrl`/api/v1/caspars/    
+
+### HTTP RETURN
+
+#### Return an array containing the differents caspars instances
+```Javascript
+[[1,
+		{
+		"object":"Caspar",
+		"producers":{},
+		"consumers":{},
+		"channels":{},
+		"layers":{},
+		"playlists":{},
+		"medias":{},
+		"id":1,
+		"casparCommon":{
+		"name":"Caspar1",
+		"id":1,
+		"ipAddr":"127.0.0.1",
+		"amcpPort":5250,
+		"oscDefaultPort":6250,
+		"oscPredefinedClient":[],
+		"logLevel":null,
+		"mediaPath":"media/",
+		"logPath":"log/",
+		"templatePath":"/media/skg/DATA/SOFTWARE/CasparCG Server/template/",
+		"thumbnailsPath":"thumbnail/",
+		"pgmId":2,
+		"pvwId":3,
+		"mvId":1,
+		"online":true,
+		"socket":null,
+		"xmlHandler":{
+		"XMLStringParam":"/media/skg/DATA/DOCUMENTS/git/CasparCGAPI/utilities/API/caspar.config",
+		"isFile":false},
+		"casparVersion":"2.1.0.472 dc2e94b Beta 2",
+		"casparPath":"/media/skg/DATA/SOFTWARE/CasparCG Server/",
+		"channelsNb":3,
+		"medias":{}}}],
+		[2,
+		{
+		"object":"Caspar",
+		"producers":{},
+		"consumers":{},
+		"channels":{},
+		"layers":{},
+		"playlists":{},
+		"medias":{},
+		"id":2,
+		"casparCommon":{
+		"name":"Caspar1",
+		"id":2,
+		"ipAddr":"127.0.0.1",
+		"amcpPort":5250,
+		"oscDefaultPort":6250,
+		"oscPredefinedClient":[],
+		"logLevel":null,
+		"mediaPath":"media/",
+		"logPath":"log/",
+		"templatePath":"/media/skg/DATA/SOFTWARE/CasparCG Server/template/",
+		"thumbnailsPath":"thumbnail/",
+		"pgmId":2,
+		"pvwId":3,
+		"mvId":1,
+		"online":true,
+		"socket":null,
+		"xmlHandler":{
+		"XMLStringParam":"/media/skg/DATA/DOCUMENTS/git/CasparCGAPI/utilities/API/caspar.config",
+		"isFile":false},
+		"casparVersion":"2.1.0.472 dc2e94b Beta 2",
+		"casparPath":"/media/skg/DATA/SOFTWARE/CasparCG Server/",
+		"channelsNb":3,
+		"medias":{}}}]]
+```
+
+***
+##  casparEdit
+### HTTP Request
+`PUT` | `apiUrl`/api/v1/caspars/`casparId`/    
+
+### BODY
+
+#### PARAMS
+
+> `ipAddr`
+>
+> `name`
+>
+#### EXAMPLE
+```Javascript
+{
+		"ipAddr":"127.0.0.1",
+		"name":"editedName"
+	}
+```
+
+### HTTP RETURN
+
+#### Return a description of the edited parameters. If a parameters is unkown, it is returned with the "not found" value.
+```Javascript
+{
+		"object":"message",
+		"code":202,
+		"type":"Success",
+		"description":{
+		"ipAddr":"127.0.0.1",
+		"name":"editedName"}}
+```
+
+***
+##  casparDelete
+### HTTP Request
+`DELETE` | `apiUrl`/api/v1/caspars/`casparId`/    
+
+### HTTP RETURN
+
+#### ERROR : return the error message
+```Javascript
+{
+		"object":"message",
+		"code":404,
+		"type":"Ressource not found",
+		"description":"caspar instance not found"}
+```
+
+#### SUCCES : return the action description
+```Javascript
+{
+		"object":"message",
+		"code":202,
+		"type":"Success",
+		"description":"caspar instance deleted"}
 ```
