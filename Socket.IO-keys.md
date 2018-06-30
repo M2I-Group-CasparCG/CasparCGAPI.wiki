@@ -2,6 +2,8 @@
 
 A Socket.IO socket is open on the server in order to give all real time informations about the CasparCG server's state.
 
+The port of the socket is `3001`.
+
 The currently available keys are : 
 
 | Key                | Desciption                            | trigger                          |
