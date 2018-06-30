@@ -1,5 +1,5 @@
 # Welcome to the CasparCGAPI wiki !
 
-## API documentation
+## [API documentation](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
 
 ## Socket.IO documentation
