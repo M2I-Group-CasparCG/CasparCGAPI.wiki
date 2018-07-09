@@ -1,3 +1,5 @@
+
+## [API documentation](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
 * [**Caspars Commands**](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Caspar-Commands)
   > Add, get, remove, edit, restart CasparCG servers. 
 * [**Producers Commands**](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Producers-Commands)
@@ -14,3 +16,7 @@
   > Add, edit, remove, add files to playlists
 * [**Medias Commands**](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Medias-Commands)
   > Get and scan medias available on the server
+
+## [Socket.IO keys](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/Socket.IO-keys)
+
+
