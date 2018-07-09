@@ -40,7 +40,7 @@ If you want more informations about the consumers and producers, please visit [c
 
 # Commands
 
-* [**Caspars Commands**](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Caspar-Commands)
+* [**Caspars Commands**](./API-%7C-Caspar-Commands)
   > Add, get, remove, edit, restart CasparCG servers. 
 * [**Producers Commands**](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Producers-Commands)
   > Add, get, remove, edit, start, stop producers. 
