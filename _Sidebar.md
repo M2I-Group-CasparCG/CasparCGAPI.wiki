@@ -1,5 +1,5 @@
 
-* [API documentation](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+* [**API Documentation**](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
 
 *  [**Caspars Commands**](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Caspar-Commands)
   > Add, get, remove, edit, restart CasparCG servers. 
