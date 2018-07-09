@@ -1,4 +1,4 @@
-* # [Home](./index)
+* # [Home](./Home)
 * ## [API](./API-%7C-Home)
   * [**General Informations**](./API-%7C-Home)
   * **Commands**
