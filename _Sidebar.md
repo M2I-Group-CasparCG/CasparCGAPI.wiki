@@ -1,6 +1,7 @@
 * # [Home](./index)
-  * ## [API]()
-    * [**General Informations**](./API-%7C-Home)
+* ## [API]()
+  * [**General Informations**](./API-%7C-Home)
+  * **Commands**
     * [**Caspars Commands**](./API-%7C-Caspar-Commands)
     * [**Producers Commands**](./API-%7C-Producers-Commands)
     * [**Consumers Commands**](./API%C2%A0%7C-Consumers-Commands)
@@ -9,4 +10,4 @@
     * [**MediaPlayer Commands**](./API-%7C-MediaPlayer-Commands)
     * [**Playlist Commands**](./API-%7C-Playlist-Commands)
     * [**Medias Commands**](./API-%7C-Medias-Commands)
-  * ## [Socket.IO]()
+* ## [Socket.IO]()
