@@ -2,4 +2,4 @@
 
 ## [API documentation](./API-%7C-Home)
 
-## [Socket.IO keys](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/Socket.IO-keys)
+## [Socket.IO keys](./Socket.IO-keys)
