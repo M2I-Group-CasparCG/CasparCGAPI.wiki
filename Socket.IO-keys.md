@@ -21,9 +21,9 @@ The currently available keys are :
 |`consumerDelete`    | return a consumer instance            | When an instance is deleted      | 
 |                    |                                       |                                --|
 |`channelEdit`       | return a channel instance             | When an instance is edited       | 
-|                    |                                       | When an instance is edited       | 
+|                    |                                       |                                --| 
 |`layerAdd`          | return a layer instance               | When an instance is created      | 
-|`layerEdit`         | return a layer instance               |                                --|
+|`layerEdit`         | return a layer instance               | When an instance is edited       |
 |`layerDelete`       | return a layer instance               |When an instance is deleted       | 
 |                    |                                       |                                --|
 |`ddrEdit`           | return a media player instance        | When an instance is edited (including time of the currently played media)  | 
