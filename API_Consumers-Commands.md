@@ -1,5 +1,5 @@
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  consumerScreenAdd
@@ -68,7 +68,7 @@
 		"medias":{}}}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  consumerStreamAdd
@@ -155,7 +155,7 @@
 		"medias":{}}}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  consumerFileAdd
@@ -222,7 +222,7 @@
 		"medias":{}}}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  consumerDecklinkAdd
@@ -293,7 +293,7 @@
 		"medias":{}}}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  consumerGet
@@ -338,7 +338,7 @@
 		"medias":{}}}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  consumerEdit
@@ -374,7 +374,7 @@
 		"displayName":"not found"}}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  consumerDelete
@@ -404,7 +404,7 @@
 		"description":"Consumer removed"}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  consumerStart
@@ -437,7 +437,7 @@
 		"returnMessage":"Error on tcp socket"}}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  consumerStop
@@ -470,7 +470,7 @@
 		"returnMessage":"Error on tcp socket"}}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  consumerGetAll
