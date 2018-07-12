@@ -1,5 +1,5 @@
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  channelSetInput
@@ -38,7 +38,7 @@
 		"description":"Channel's input switched"}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  channelGet
@@ -89,7 +89,7 @@
 		"lastLayerId":20}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  channelGetAll
@@ -220,7 +220,7 @@
 		"lastLayerId":21}]]
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  channelLayerGetAll
@@ -270,7 +270,7 @@
 		"isActive":false}]]
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  channelEdit
