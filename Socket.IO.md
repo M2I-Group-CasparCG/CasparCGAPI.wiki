@@ -1,4 +1,4 @@
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 A Socket.IO socket is open on the server in order to give all real time informations about the CasparCG server's state.
 
