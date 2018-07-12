@@ -1,5 +1,5 @@
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  mediaGetAll
@@ -96,7 +96,7 @@
 		"formattedSize":"1.27 Mo"}]]
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  mediaGet
@@ -122,7 +122,7 @@
 		"formattedSize":"16.69 Mo"}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  mediaScan
