@@ -1,5 +1,5 @@
 # Welcome to the CasparCGAPI wiki !
 
-## [API documentation](./API-%7C-Home)
+## [API documentation](./API_Home)
 
-## [Socket.IO Documentation](./Socket.IO-keys)
+## [Socket.IO Documentation](./Socket.IO)
