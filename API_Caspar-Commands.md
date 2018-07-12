@@ -61,7 +61,7 @@
 		"medias":{}}}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  casparRestart
@@ -94,7 +94,7 @@
 		"returnMessage":"Error on tcp socket"}}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  casparIni
@@ -228,7 +228,7 @@
 		"lastLayerId":20}]]
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  casparGet
@@ -283,7 +283,7 @@
 		"medias":{}}}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  casparGetAll
@@ -364,7 +364,7 @@
 		"medias":{}}}]]
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  casparEdit
@@ -400,7 +400,7 @@
 		"name":"editedName"}}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  casparDelete
