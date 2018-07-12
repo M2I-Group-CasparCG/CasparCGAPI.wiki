@@ -1,5 +1,5 @@
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  ddrPlay
@@ -20,7 +20,7 @@
 		"description":"Ddr play"}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  ddrPause
@@ -41,7 +41,7 @@
 		"description":"Ddr pause"}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  ddrNext
@@ -62,7 +62,7 @@
 		"description":"Ddr next"}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  ddrPrevious
@@ -92,7 +92,7 @@
 		"description":"Ddr previous"}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  ddrGetPlaylist
@@ -171,7 +171,7 @@
 		"medias":{}}}
 ```
 
-[Return](https://github.com/M2I-Group-CasparCG/CasparCGAPI/wiki/API-%7C-Home)
+[Return](./API_Home)
 
 ***
 ##  ddrGetCurrentMedia
